@@ -234,10 +234,11 @@ metadata:
 
 test_plan:
   current_focus:
-    - "User Authentication with Emergent Auth"
-    - "Ideas CRUD Operations"
-    - "Search and Filtering"
-    - "Categories and Tags API"
+    - "Emergent Authentication Integration"
+    - "Rich Text Editor"
+    - "Ideas Management Interface"
+    - "Search and Filtering UI"
+    - "Notion-style UI Design"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
